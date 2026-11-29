@@ -32,5 +32,5 @@ jobs:
               echo "::error::$name: github.com/$repo has no public .claude-plugin/plugin.json named \"$name\" on its default branch"
               status=1
             fi
-          done < <(jq -r '.plugins[] | select(.source | objects | .source == "github") | "\(.name) \(.source.repo)"' .claude-plugin/marketplace.json)
+          done < <(jq -r '.plugins[] | select(.source | type == "object") | "\(.name) \(.source | .repo // (.url // "" | ltrimstr("https://github.com/") | rtrimstr(".git")))"' .claude-plugin/marketplace.json)
           exit "$status"
