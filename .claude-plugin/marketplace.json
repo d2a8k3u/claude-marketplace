@@ -8,8 +8,8 @@
     {
       "name": "adaptive-cognitive-memory",
       "source": {
-        "source": "github",
-        "repo": "d2a8k3u/adaptive-cognitive-memory"
+        "source": "url",
+        "url": "https://github.com/d2a8k3u/adaptive-cognitive-memory.git"
       },
       "description": "One local memory for Claude Code, Codex and OpenCode, shared by every project: measured recall through hooks, explicit capture, and memory content never leaves your machine",
       "category": "productivity",
