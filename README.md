@@ -11,6 +11,8 @@ claude plugin install <plugin>@d2a8k3u-construct
 
 `<plugin>` is a name from the table below. Inside a Claude Code session, `/plugin` does the same from a menu. Start a new session to load the plugin.
 
+Codex installs `adaptive-cognitive-memory` from this marketplace too. It needs a few more steps, listed in [Install on Codex](https://github.com/d2a8k3u/adaptive-cognitive-memory/blob/main/docs/install.md#codex).
+
 | Plugin | What it does | Requirements and setup |
 | --- | --- | --- |
 | `adaptive-cognitive-memory` | One local memory for Claude Code, Codex and OpenCode, shared by every project: what the agent stores in one session comes back in later sessions, on any of the three. | [d2a8k3u/adaptive-cognitive-memory](https://github.com/d2a8k3u/adaptive-cognitive-memory) |
