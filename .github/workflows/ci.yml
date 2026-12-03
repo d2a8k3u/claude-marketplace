@@ -21,7 +21,7 @@ jobs:
           node-version: "22"
       - run: npm install --global @anthropic-ai/claude-code
       - run: claude plugin validate .
-      - name: Check that every plugin repository serves its manifest
+      - name: Check that every plugin repository serves a matching manifest
         env:
           GH_TOKEN: ${{ github.token }}
         run: .github/scripts/check-plugin-manifests.sh
