@@ -6,20 +6,47 @@ Claude Code plugins in one marketplace: cross-project memory, a specialist agent
 
 ```bash
 claude plugin marketplace add d2a8k3u/claude-marketplace
-claude plugin install <plugin>@d2a8k3u-construct
 ```
 
-`<plugin>` is a name from the table below. Inside a Claude Code session, `/plugin` does the same from a menu. Start a new session to load the plugin.
-
-Codex installs `adaptive-cognitive-memory` from this marketplace too. It needs a few more steps, listed in [Install on Codex](https://github.com/d2a8k3u/adaptive-cognitive-memory/blob/main/docs/install.md#codex). `agentic-team` runs on Codex and OpenCode from a clone of its repository, as its [Install](https://github.com/d2a8k3u/agentic-team/blob/main/docs/install.md) describes.
-
-| Plugin | What it does | Requirements and setup |
-| --- | --- | --- |
-| `adaptive-cognitive-memory` | One local memory for Claude Code, Codex and OpenCode, shared by every project: what the agent stores in one session comes back in later sessions, on any of the three. | [d2a8k3u/adaptive-cognitive-memory](https://github.com/d2a8k3u/adaptive-cognitive-memory) |
-| `agentic-team` | Specialist agents take a feature from your request to a reviewed, documented change: you approve the plan, agents build it test first, QA checks every task and an auditor checks the result. | Python 3.11 or newer and git; [d2a8k3u/agentic-team](https://github.com/d2a8k3u/agentic-team) |
-| `slack-board` | A board of your Slack messages: drafts replies in your tone of voice and sends them after your approval. | [d2a8k3u/slack-board](https://github.com/d2a8k3u/slack-board) |
+Then install each plugin you want with the command in its section under [Plugins](#plugins). Inside a Claude Code session, `/plugin` does the same from a menu. Start a new session to load the plugin.
 
 If you added the marketplace when it was called `construct`, Claude Code keeps that name on your machine. Use `construct` wherever this page says `d2a8k3u-construct`, and do not add the marketplace again: installing from a second copy leaves the plugin enabled twice.
+
+## Plugins
+
+### adaptive-cognitive-memory
+
+One local memory for Claude Code, Codex and OpenCode, shared by every project: what the agent stores in one session comes back in later sessions, on any of the three.
+
+```bash
+claude plugin install adaptive-cognitive-memory@d2a8k3u-construct
+```
+
+Codex installs it from this marketplace too. It needs a few more steps, listed in [Install on Codex](https://github.com/d2a8k3u/adaptive-cognitive-memory/blob/main/docs/install.md#codex).
+
+Setup and docs: [d2a8k3u/adaptive-cognitive-memory](https://github.com/d2a8k3u/adaptive-cognitive-memory)
+
+### agentic-team
+
+Specialist agents take a feature from your request to a reviewed, documented change: you approve the plan, agents build it test first, QA checks every task and an auditor checks the result. It needs Python 3.11 or newer and git.
+
+```bash
+claude plugin install agentic-team@d2a8k3u-construct
+```
+
+Codex and OpenCode run it from a clone of its repository, as its [Install](https://github.com/d2a8k3u/agentic-team/blob/main/docs/install.md) describes.
+
+Setup and docs: [d2a8k3u/agentic-team](https://github.com/d2a8k3u/agentic-team)
+
+### slack-board
+
+A board of your Slack messages: drafts replies in your tone of voice and sends them after your approval.
+
+```bash
+claude plugin install slack-board@d2a8k3u-construct
+```
+
+Setup and docs: [d2a8k3u/slack-board](https://github.com/d2a8k3u/slack-board)
 
 ## Updates
 
@@ -30,7 +57,7 @@ claude plugin marketplace update d2a8k3u-construct
 claude plugin update <plugin>@d2a8k3u-construct
 ```
 
-Start a new session to load the update.
+`<plugin>` is a name from [Plugins](#plugins). Start a new session to load the update.
 
 ## Feedback
 
