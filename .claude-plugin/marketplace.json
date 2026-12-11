@@ -1,6 +1,6 @@
 {
   "name": "d2a8k3u-construct",
-  "description": "Claude Code plugins: cross-project memory and a Slack board that drafts replies for your approval",
+  "description": "Claude Code plugins: cross-project memory, a specialist agent team that takes a feature from your request to a reviewed change, and a Slack board that drafts replies for your approval",
   "owner": {
     "name": "David Kulhanek"
   },
@@ -24,6 +24,27 @@
         "embeddings",
         "semantic-search",
         "sqlite"
+      ]
+    },
+    {
+      "name": "agentic-team",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/d2a8k3u/agentic-team.git"
+      },
+      "description": "Specialist agents take a feature from your request to a reviewed, documented change: you approve the plan, agents build it test first, QA checks every task and an auditor checks the result.",
+      "category": "development",
+      "tags": [
+        "agents",
+        "subagents",
+        "multi-agent",
+        "workflow",
+        "planning",
+        "code-review",
+        "qa",
+        "tdd",
+        "codex",
+        "opencode"
       ]
     },
     {
