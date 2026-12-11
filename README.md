@@ -1,6 +1,6 @@
 # Claude Marketplace
 
-Claude Code plugins in one marketplace: cross-project memory and a Slack board that drafts your replies. Add the marketplace once, then install the plugins you want.
+Claude Code plugins in one marketplace: cross-project memory, a specialist agent team that takes a feature from your request to a reviewed change, and a Slack board that drafts your replies. Add the marketplace once, then install the plugins you want.
 
 ## Install
 
@@ -11,11 +11,12 @@ claude plugin install <plugin>@d2a8k3u-construct
 
 `<plugin>` is a name from the table below. Inside a Claude Code session, `/plugin` does the same from a menu. Start a new session to load the plugin.
 
-Codex installs `adaptive-cognitive-memory` from this marketplace too. It needs a few more steps, listed in [Install on Codex](https://github.com/d2a8k3u/adaptive-cognitive-memory/blob/main/docs/install.md#codex).
+Codex installs `adaptive-cognitive-memory` from this marketplace too. It needs a few more steps, listed in [Install on Codex](https://github.com/d2a8k3u/adaptive-cognitive-memory/blob/main/docs/install.md#codex). `agentic-team` runs on Codex and OpenCode from a clone of its repository, as its [Install](https://github.com/d2a8k3u/agentic-team/blob/main/docs/install.md) describes.
 
 | Plugin | What it does | Requirements and setup |
 | --- | --- | --- |
 | `adaptive-cognitive-memory` | One local memory for Claude Code, Codex and OpenCode, shared by every project: what the agent stores in one session comes back in later sessions, on any of the three. | [d2a8k3u/adaptive-cognitive-memory](https://github.com/d2a8k3u/adaptive-cognitive-memory) |
+| `agentic-team` | Specialist agents take a feature from your request to a reviewed, documented change: you approve the plan, agents build it test first, QA checks every task and an auditor checks the result. | Python 3.11 or newer and git; [d2a8k3u/agentic-team](https://github.com/d2a8k3u/agentic-team) |
 | `slack-board` | A board of your Slack messages: drafts replies in your tone of voice and sends them after your approval. | [d2a8k3u/slack-board](https://github.com/d2a8k3u/slack-board) |
 
 If you added the marketplace when it was called `construct`, Claude Code keeps that name on your machine. Use `construct` wherever this page says `d2a8k3u-construct`, and do not add the marketplace again: installing from a second copy leaves the plugin enabled twice.
