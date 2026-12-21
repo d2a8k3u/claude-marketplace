@@ -1,6 +1,6 @@
 {
   "name": "d2a8k3u-construct",
-  "description": "Claude Code plugins: cross-project memory, a specialist agent team that takes a feature from your request to a reviewed change, and a Slack board that drafts replies for your approval",
+  "description": "Claude Code plugins: cross-project memory, a specialist agent team that takes a feature from your request to a reviewed change, a Slack board that drafts replies for your approval, and dojo for thinking a problem through before you build it",
   "owner": {
     "name": "David Kulhanek"
   },
@@ -45,6 +45,26 @@
         "tdd",
         "codex",
         "opencode"
+      ]
+    },
+    {
+      "name": "dojo",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/d2a8k3u/dojo.git"
+      },
+      "description": "Think a problem through before you build it: brainstorm options, spar until every decision is settled, spike open questions against fixed criteria and review afterwards. Facts come only from sources read in the session.",
+      "category": "productivity",
+      "tags": [
+        "decision-making",
+        "brainstorming",
+        "architecture",
+        "design-review",
+        "spike",
+        "retrospective",
+        "lessons-learned",
+        "agents",
+        "subagents"
       ]
     },
     {
