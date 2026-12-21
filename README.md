@@ -1,6 +1,6 @@
 # Claude Marketplace
 
-Claude Code plugins in one marketplace: cross-project memory, a specialist agent team that takes a feature from your request to a reviewed change, and a Slack board that drafts your replies. Add the marketplace once, then install the plugins you want.
+Claude Code plugins in one marketplace: cross-project memory, a specialist agent team that takes a feature from your request to a reviewed change, a Slack board that drafts your replies, and dojo for thinking a problem through before you build it. Add the marketplace once, then install the plugins you want.
 
 ## Install
 
@@ -37,6 +37,16 @@ claude plugin install agentic-team@d2a8k3u-construct
 Codex and OpenCode run it from a clone of its repository, as its [Install](https://github.com/d2a8k3u/agentic-team/blob/main/docs/install.md) describes.
 
 Setup and docs: [d2a8k3u/agentic-team](https://github.com/d2a8k3u/agentic-team)
+
+### dojo
+
+Four commands for thinking a problem through before you build it: brainstorm options, spar until every decision is settled, spike open questions against criteria fixed in advance, and review decisions and sessions afterwards. Its lessons store and session digest need Node 22.18 or newer.
+
+```bash
+claude plugin install dojo@d2a8k3u-construct
+```
+
+Setup and docs: [d2a8k3u/dojo](https://github.com/d2a8k3u/dojo)
 
 ### slack-board
 
